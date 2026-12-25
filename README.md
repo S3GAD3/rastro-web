@@ -1,7 +1,7 @@
 # RASTRO WEB
 
 **Herramienta OSINT para investigar dominios, direcciones IP y URL desde el navegador.**
-Un único fichero HTML, sin servidor, sin instalación y sin claves de API.
+Un único fichero HTML, sin servidor propio, sin instalación y sin claves de API. **Demo:** https://s3gad3.github.io/rastro-web/ Las consultas directas salen desde tu navegador a servicios públicos (DNS, RDAP, certificados, Wayback y otros); ver [Privacidad y OPSEC](#privacidad-y-opsec).
 
 ![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue)
 ![Versión 3.0](https://img.shields.io/badge/versi%C3%B3n-3.0-1259b8)
@@ -283,7 +283,7 @@ El último parámetro (`true`) hace que la fuente aparezca en el nivel Esencial.
 
 ## Uso responsable
 
-RASTRO WEB está pensada para investigación autorizada de cibercrimen, ciberinteligencia y análisis de amenazas.
+RASTRO WEB está pensada para la investigación en fuentes abiertas, la ciberinteligencia y el análisis de amenazas.
 
 - Trabaja solo con fuentes abiertas y no realiza acciones intrusivas, pero quien la usa es responsable de cumplir la normativa aplicable y las condiciones de uso de cada servicio consultado.
 - Los resultados son indicios técnicos. No acreditan por sí solos la identidad ni la responsabilidad de una persona y deben contrastarse antes de sustentar cualquier conclusión.
